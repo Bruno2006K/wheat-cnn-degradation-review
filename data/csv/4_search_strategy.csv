@@ -1,0 +1,18 @@
+﻿N°,Fecha documentada,Base de datos,Consulta original,Filtros originales,Entradas exportadas,Consulta propuesta (sin ejecutar),Archivo exportado
+1,No consta,ScienceDirect,No consta,No constan,100,"wheat AND (leaf OR foliar) AND disease AND (CNN OR ""transfer learning"")",ScienceDirect_citations_1794229438844.txt
+2,No consta,ScienceDirect,No consta,No constan,66,"wheat AND (leaf OR foliar) AND disease AND (CNN OR ""transfer learning"")",ScienceDirect_citations_1794229456092.txt
+3,09/11/2026 (exportación),Scopus,No consta,No constan,75,"TITLE-ABS-KEY((wheat OR ""Triticum aestivum"") AND (leaf OR leaves OR foliar) AND (disease OR rust OR mildew) AND (CNN OR ""convolutional neural network"" OR ""transfer learning""))",export_39f3d81a-ded3-4148-af29-2cc34807ef0a_2026-11-09T130502.577618036.txt
+4,No consta,Web of Science,No consta,No constan,49,"TS=((wheat OR ""Triticum aestivum"") AND (leaf OR leaves OR foliar) AND (disease OR rust OR mildew) AND (CNN OR ""convolutional neural network"" OR ""transfer learning""))",savedrecs.txt
+5,No consta,PubMed,No consta,No constan,3,(wheat[Title/Abstract] OR Triticum[Title/Abstract]) AND (leaf[Title/Abstract] OR foliar[Title/Abstract]) AND (disease[Title/Abstract] OR rust[Title/Abstract]),abstract-TriticumMe-set.txt
+6,No consta,PubMed,No consta,No constan,3,(wheat[Title/Abstract] OR Triticum[Title/Abstract]) AND (leaf[Title/Abstract] OR foliar[Title/Abstract]) AND (disease[Title/Abstract] OR rust[Title/Abstract]),summary-TriticumMe-set.txt
+,,,,,,,
+Balance,Entradas de los archivos,,,,296,,
+,Entradas repetidas,,,,31,,
+,Referencias únicas,,,,265,,
+,,,,,,,
+,Alcance,,Los conteos corresponden a los archivos TXT. El total original de resultados por consulta no consta. PubMed exportó las mismas tres referencias en dos formatos.,,,,
+,Búsqueda complementaria,,"Para explorar robustez, añadir un bloque con illumination, shadow, noise, blur, background, color variation, field conditions o domain shift.",,,,
+,Cribado preliminar,,5 · Priorizar texto completo | 40 · Revisar texto completo | 25 · Verificar pertinencia | 8 · Contexto bibliográfico | 187 · Fuera de alcance,,,,
+,,,,,,,
+,Búsqueda complementaria ejecutada (26/11/2026),,"Búsqueda web (motor general + DOAJ, PMC, MDPI, Frontiers, Nature, IEEE Access y repositorios) con combinaciones de: wheat (rust | septoria | powdery mildew | blotch | yellow rust | stripe rust) + (CNN | deep learning | transfer learning | YOLO | lightweight) + (field | natural conditions | complex background | illumination | robustness). Se añadieron 40 registros nuevos de acceso abierto que superan el filtro por contenido y por resumen.",,,,
+,Total tras la corrección,,268 registros originales + 40 nuevos = 308; incluidos por resumen: 63,,,,

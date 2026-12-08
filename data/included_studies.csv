@@ -1,0 +1,47 @@
+﻿study,year,journal,task,questions_answered_yes,contribution
+Atanasov et al.,2025,Applied Sciences,Segmentation,"SQ1, SQ2, SQ4",High
+Hassan et al.,2024,Alexandria Engineering Journal,Segmentation,"GQ, SQ1, SQ2, SQ4",High
+Jiang et al.,2024,Plants (Basel),Detection,"GQ, SQ3, SQ4",High
+Kaur et al.,2026,Journal of the Saudi Society of Agricultural Sciences,Classification,"GQ, SQ2, SQ4",High
+Long et al.,2023,Plant Pathology,Classification,"SQ1, SQ2, SQ3, SQ4",High
+Mao et al.,2026,Nongye Gongcheng Xuebao/Transactions of the Chinese Society of Agricultural Engineering,Segmentation,"GQ, SQ1, SQ4",High
+Schirrmann et al.,2021,Frontiers in Plant Science,Classification,"GQ, SQ2, SQ4",High
+Zenkl et al.,2025,Computers and Electronics in Agriculture,Segmentation,"SQ2, SQ3, SQ4",High
+Zhou et al.,2024,Frontiers in Plant Science,Classification,"GQ, SQ1, SQ2, SQ4",High
+Anwar et al.,2023,Sensors,Segmentation,"SQ3, SQ4",Medium
+Arslan et al.,2026,Scientific Reports,Classification,SQ4,Medium
+Chen et al.,2025,Frontiers in Plant Science,Classification,"SQ3, SQ4",Medium
+Cheng et al.,2023,Plants (Basel),Detection,"SQ1, SQ3, SQ4",Medium
+Dong et al.,2024,Scientific Reports,Classification,"SQ1, SQ3, SQ4",Medium
+Genaev et al.,2021,Plants (Basel),Classification,"SQ3, SQ4",Medium
+Jiang et al.,2022,Remote Sensing,Classification,"SQ1, SQ3",Medium
+Jouini et al.,2024,AgriEngineering,Classification,"SQ1, SQ4",Medium
+Kumar et al.,2025,Current Plant Biology,Classification,"SQ3, SQ4",Medium
+Li et al.,2023,Applied Sciences,Classification,"SQ1, SQ4",Medium
+Li et al.,2025,Agriculture (Switzerland),Classification,"SQ1, SQ3, SQ4",Medium
+Lin et al.,2019,IEEE Access,Classification,"SQ3, SQ4",Medium
+Liu et al.,2022,Frontiers in Plant Science,Detection,—,Medium
+Liu et al.,2024,Plant Phenomics,Segmentation,"SQ1, SQ4",Medium
+Mahmood et al.,2025,Scientific Reports,Classification,SQ4,Medium
+Mathieu et al.,2024,Plant Methods,Segmentation,"SQ3, SQ4",Medium
+Mi et al.,2020,Frontiers in Plant Science,Classification,"SQ1, SQ4",Medium
+Nigam et al.,2025,Frontiers in Plant Science,Classification,"SQ1, SQ3, SQ4",Medium
+Önler and Köycü,2024,Applied Sciences,Detection,"SQ3, SQ4",Medium
+Pan et al.,2021,Sensors,Segmentation,"SQ1, SQ4",Medium
+Qian et al.,2025,Agriculture (Switzerland),Detection,SQ4,Medium
+Qiao et al.,2026,Smart Agricultural Technology,Classification,"SQ1, SQ4",Medium
+Qu et al.,2024,IEEE Access,Detection,SQ4,Medium
+Shafi et al.,2023,IEEE Access,Classification,"SQ1, SQ4",Medium
+Tegegne et al.,2025,Discover Applied Sciences,Classification,"SQ1, SQ4",Medium
+Wen et al.,2023,Life (Basel),Classification,"SQ1, SQ3, SQ4",Medium
+Wen et al.,2024,Plants (Basel),Classification,"SQ1, SQ3, SQ4",Medium
+Xie et al.,2025,Agronomy (Basel),Classification,"SQ1, SQ4",Medium
+Yang and Yao,2024,Smart Agriculture (Zhihui Nongye),Detection,SQ4,Medium
+Yao et al.,2023,Open Life Sciences,Classification,"SQ3, SQ4",Medium
+Yao et al.,2024,IEEE Access,Detection,SQ4,Medium
+Yousafzai et al.,2025,IEEE Access,Classification,"SQ1, SQ3, SQ4",Medium
+Zang et al.,2025,Frontiers in Plant Science,Segmentation,SQ4,Medium
+Zhang et al.,2019,Remote Sensing,Classification,SQ4,Medium
+Zhang et al.,2021,Remote Sensing,Segmentation,SQ4,Medium
+Zhang et al.,2022,Frontiers in Plant Science,Classification,SQ1,Medium
+Zhong et al.,2025,International Journal of Advanced Computer Science and Applications,Detection,SQ4,Medium
