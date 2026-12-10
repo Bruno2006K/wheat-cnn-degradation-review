@@ -1,5 +1,5 @@
 ﻿w,Criterio aplicado
-Base de selección,Lectura del título y resumen de los 265 registros de la hoja BD-Artículos. No equivale a lectura de texto completo.
+Base de selección,Lectura del título y resumen de los 308 registros de la hoja BD-ARTICULOS (268 de las bases de datos y 40 de la búsqueda complementaria). La versión inicial de este cribado se hizo sobre 265 registros y se corrigió el 26/11/2026 (ver filas siguientes).
 Población,Modelos CNN aplicados a clasificación/detección/segmentación de enfermedades en imágenes de hojas de trigo.
 Exposición,"Variabilidad ambiental natural o inducida: campo, iluminación, sombras, fondos complejos, ruido, desenfoque, rocío u otras interferencias visuales."
 Comparación,"Preferencia por el mismo modelo evaluado en condiciones controladas y de campo; si el resumen no lo confirma, queda como revisar texto completo."

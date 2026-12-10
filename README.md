@@ -3,7 +3,7 @@
 Supplementary material for the preprint by **Bruno Luis Angel Ordoñez Gonzales** and **Walter Cueva Chavez**
 (Computer and Systems Engineering Program, Faculty of Engineering, Universidad Privada Antenor Orrego, Trujillo, Peru).
 
-- **Preprint:** OSF Preprints — _add link / DOI here_
+- **Preprint:** Zenodo — [10.5281/zenodo.25028688](https://doi.org/10.5281/zenodo.25028688)
 - **Submitted to:** Computers and Electronics in Agriculture (not peer reviewed)
 
 ## Contents
@@ -112,7 +112,7 @@ Ordered by contribution and author. "Questions answered" lists those the study a
 
 ## How to cite
 
-> Ordoñez Gonzales, B. L. A., & Cueva Chavez, W. (2026). *Predictive degradation of CNNs with transfer learning under environmental variability in wheat leaf images: A systematic review* [Preprint]. OSF Preprints. _DOI_
+> Ordoñez Gonzales, B. L. A., & Cueva Chavez, W. (2026). *Predictive degradation of CNNs with transfer learning under environmental variability in wheat leaf images: A systematic review* [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25028688
 
 ## License
 
